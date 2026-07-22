@@ -1,0 +1,7 @@
+.DS_Store
+
+# Large dataset files (>30 MB) — excluded from Git
+Datasets_Final/final_dataset.csv
+Datasets_Final/Baton_Rouge_Police_Crime_Incidents_2020.csv
+Datasets_Final/EBR_Sheriff_s_Office_Crime_Incidents_20240917.csv
+Datasets_Final/Baton_Rouge_Police_Crime_Incidents_20240916.csv
